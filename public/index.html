@@ -360,4 +360,5 @@ let last=performance.now(),acc=0;
  if(playing){acc+=dt;while(acc>=1/480){step(1/480);acc-=1/480}}
  if(msgT>0&&(msgT-=dt)<=0)$('msg').textContent='';
  if($('load')&&ready&&[...(navigator.getGamepads?navigator.getGamepads():[])].some(g=>g&&g.buttons.some(b=>b.pressed)))go();if(!$('load'))gamepad();draw(dt);if(AC){const v=playing?P.v:0,g=playing&&!P.air;wg.gain.value=Math.min(.22,v*.008+(g?v*.003:0));wf.frequency.value=250+v*(g?45:90)}R.render(scene,cam)})(last);
-</script></body></html>
+</script>
+<script src="mp.js"></script></body></html>
